@@ -8,5 +8,6 @@ The Key changes are:
 3) NI Card
 4) NI Terminal block
 5) NI Card Chassis
+6) Laser Combiner
 
  
