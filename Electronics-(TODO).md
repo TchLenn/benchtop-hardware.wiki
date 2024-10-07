@@ -1,11 +1,11 @@
 # Components overview
-NI Card: 
-Chassis:
-Terminal Block:
+NI Card:\ 
+Chassis:\
+Terminal Block:\
 
 # Wiring
-Photo:
-Diagram:
-Table: 
+Photo:\
+Diagram:\
+Table: \
 
 
