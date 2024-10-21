@@ -1,4 +1,5 @@
-## I have modified the original design to allow:
+## Overview
+These modifications allow
 * 6 laser lines 
 * Updated NI components at reduced cost
 
