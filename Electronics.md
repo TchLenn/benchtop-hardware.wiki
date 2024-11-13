@@ -1,7 +1,17 @@
+# Same but different
+These 3 components replace the National Instruments components from the original design. This configuration costs less than the original for 4 laser lines and allows control of up to 6 laser lines. \
+\
+**Required: a thunderbolt port on the computer that is running the microscope.** This is how the PC will communicate with the signal generation card, via the chassis. This is instead of using another NI card in the original configuration.\
+\
+Instead of **BNC connections** to the BNC-2110 terminal block, the microscope components are now connected to the SCB-68A terminal block by bare wire connections to screw terminals. While this may sound intimidating, it is actually simple and cheap.    
+ 
+
 # Components overview
 Signal Generation Card: [PXIe-6738 (National Instruments)](https://www.ni.com/en-gb/shop/model/pxie-6738.html?srsltid=AfmBOor5Etj71wU5S5Bem35NiR9oHQXaPnFF0Ne-5IMG08o5jEcvnTK8)\
 Chassis: [PXIe-1090 ](https://www.ni.com/en-gb/shop/model/pxie-1090.html)\
 Terminal Block: [SCB-68A](https://www.ni.com/en-gb/support/model.scb-68a.html?srsltid=AfmBOopehCdmUV9SjBW41swmCDfQKptYbVrebmJ19qD5J4tQeY2-U0_k)
+\
+\
 
 # Wiring
 SCB-68A Terminal Block (National Instruments)
