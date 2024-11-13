@@ -17,10 +17,15 @@ Terminal Block: [SCB-68A](https://www.ni.com/en-gb/support/model.scb-68a.html?sr
 SCB-68A Terminal Block (National Instruments)
 ![Small_wiring](https://github.com/user-attachments/assets/8274a930-542d-47cb-a468-e88cc71a25db)
 \
-\
+
+***
+
 Diagram: Red = live/conductor; black = ground \
 <img width="1000" alt="wiring diagram" src="https://github.com/user-attachments/assets/69f78140-79ab-41d1-aa37-e6abe698772a">
 \
+
+***
+
 Pin connections and ports:
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
