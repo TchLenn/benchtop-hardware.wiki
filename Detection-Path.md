@@ -9,4 +9,4 @@ You can find ready to slice .stl files [here](https://github.com/TchLenn/benchto
 
 Also you can buy a 2-inch long 1/4"-20 screw (eg. Thorlabs [SH25S200](https://www.thorlabs.com/thorproduct.cfm?partnumber=SH25S200)) to mount the camera rather than hacksawing the metric M6 screw.
 
-**!!IMPORTANT!!** Don't forget to also raise the cage assembly to ~106mm above the breadboard in [step 9 here](https://github.com/mesoSPIM/benchtop-hardware/wiki/Excitation-arms-assembly#installing-the-modified-nikon-50-mm-into-cage-assembly)
+**!!IMPORTANT!!** Don't forget to also raise the cage assembly to ~106mm above the breadboard when [installing the modified Nikon 50 mm into cage assembly (step 9)](https://github.com/mesoSPIM/benchtop-hardware/wiki/Excitation-arms-assembly#installing-the-modified-nikon-50-mm-into-cage-assembly)
