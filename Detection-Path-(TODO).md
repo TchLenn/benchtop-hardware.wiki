@@ -1,4 +1,13 @@
-Filter Wheel:
+
+# Filter Wheel:
+To accommodate more emission filters, I used the [8-slot ZWO filter wheel](https://www.firstlightoptics.com/zwo-accessories/zwo-8x-1-25-electronic-filter-wheel-efw.html)
+
+# 3D Printed parts:
+My solution to fit the larger filter wheel was to change the dimensions of the 3D printed parts in the detection path. 
+
+You can find ready to slice .stl files [here](https://github.com/TchLenn/benchtop-hardware/tree/main/Benchtop-UCL-London/custom-parts).
+
+Also you can buy a 2-inch long 1/4"-20 screw (eg. Thorlabs [SH25S200](https://www.thorlabs.com/thorproduct.cfm?partnumber=SH25S200)) to mount the camera rather than hacksawing the metric M6 screw.
 
 
-3D Printed parts:
+ 
